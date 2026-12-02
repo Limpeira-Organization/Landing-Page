@@ -51,20 +51,6 @@ body {
   color: var(--color-ink);
 }
 
-/* Grama decorativa usada no hero e no mockup */
-.grass-pattern {
-  background-image:
-    radial-gradient(circle at 20% 80%, rgb(70 191 116 / 0.55) 0 18%, transparent 19%),
-    radial-gradient(circle at 70% 70%, rgb(34 163 86 / 0.6) 0 22%, transparent 23%),
-    radial-gradient(circle at 45% 95%, rgb(19 104 57 / 0.7) 0 25%, transparent 26%),
-    linear-gradient(180deg, #a8d8b9 0%, #5fb07f 100%);
-}
-
-@keyframes fade-in {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
 @keyframes ping-soft {
   0% { transform: scale(1); opacity: 0.6; }
   100% { transform: scale(2.4); opacity: 0; }
